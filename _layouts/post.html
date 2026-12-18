@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article class="paper">
+  <header>
+    <div class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %b %Y" }}</time>
+      {% include topic.html article=page %}
+    </div>
+    <h1>{{ page.title | escape | replace: ' - ', ' — ' }}</h1>
+  </header>
+  <div class="prose">{{ content }}</div>
+  <a class="back" href="{{ '/' | relative_url }}#writing">â† All writing</a>
+</article>

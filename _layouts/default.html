@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  {% include head.html %}
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead wrap">
+      <a class="mark" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">S<span>/</span>T</a>
+      <nav aria-label="Main">
+        <a href="{{ '/' | relative_url }}#writing"{% if page.layout == "home" or page.layout == "post" %} aria-current="location"{% endif %}>Writing</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+        <span class="divider"></span>
+        <a href="https://github.com/{{ site.github_username }}" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56l-.02-2.16c-3.24.7-3.92-1.37-3.92-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.77 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.48.12-3.09 0 0 .98-.31 3.2 1.2a11 11 0 0 1 5.82 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.61.24 2.79.12 3.09.75.82 1.2 1.86 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.8 1.07.8 2.15l-.02 3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+          </svg>
+        </a>
+        <a href="{{ '/feed.xml' | relative_url }}" aria-label="RSS feed" title="RSS feed">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true">
+            <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+            <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+          </svg>
+        </a>
+      </nav>
+    </header>
+    <main class="wrap" id="main">
+      {{ content }}
+    </main>
+    <footer class="wrap">
+      <span>Built by hand. Always unfinished.</span>
+      <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </footer>
+  </body>
+</html>

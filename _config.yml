@@ -21,16 +21,15 @@
 title: Sunaabh's Knowledge Trove
 email: tsunaabh@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  I'm Sunaabh, an Engineer working at arm, and this is my blog.
+  Notes on systems, hardware and algorithms by Sunaabh Trivedi.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+url: "https://sunaabh.com"
+github_username: sunaabh-trivedi
 
 # Build settings
-theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
 
 # Exclude from processing.
 # The following items will not be processed, by default.
